@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SOC Prime is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://socprime.com
+SOC Prime provides a threat intelligence platform that aggregates, curates, and delivers actionable cyber threat data to security teams. Their service includes a searchable knowledge base, automated alerts, and integration with security tools to help organizations prioritize and respond to emerging threats. The platform aims to reduce the time to detect and mitigate attacks by offering real‑time insights and contextual information about adversary tactics, techniques, and procedures.
+
+**Areas:** Threat Intelligence · Cybersecurity · Threat Detection · Security Operations · SOC Prime
+
+## SOC Prime on APIs.io
+
+Everything profiled for SOC Prime is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/soc-prime/](https://apis.io/providers/soc-prime/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [SOC Prime API](https://apis.io/apis/soc-prime/soc-prime-api-2/) — SOC Prime provides a content list API documented at the help site.
+- [SOC Prime API](https://apis.io/apis/soc-prime/soc-prime-api/) — SOC Prime API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-17); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1ActiveThreatsGetUpdatesResponse](https://apis.io/schemas/soc-prime/soc-prime-get-v1-active-threats-get-updates-response/)
+- [GetV1CustomFieldMappingResponse](https://apis.io/schemas/soc-prime/soc-prime-get-v1-custom-field-mapping-response/)
+- [GetV1EventAnalysesResponse](https://apis.io/schemas/soc-prime/soc-prime-get-v1-event-analyses-response/)
+- [PostV1UncoderIocGenerateQueryRequest](https://apis.io/schemas/soc-prime/soc-prime-post-v1-uncoder-ioc-generate-query-request/)
+- [PostV1UncoderReverseResponse](https://apis.io/schemas/soc-prime/soc-prime-post-v1-uncoder-reverse-response/)
+- [PostV1UncoderWardenResponse](https://apis.io/schemas/soc-prime/soc-prime-post-v1-uncoder-warden-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Soc Prime Context](https://apis.io/jsonld/soc-prime/soc-prime-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SOC Prime API Rules](https://apis.io/rules/soc-prime/soc-prime-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SOC Prime Domain Security](https://apis.io/security/soc-prime/soc-prime-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://socprime.com)
+- [Documentation](https://help.socprime.com/)
+- [Getting started](https://help.socprime.com/en/articles/6261236-automation-getting-started)
+- [Sign up](https://tdm.socprime.com/signup?ref=socprime)
+- [Support](https://help.socprime.com/en/)
+- [Blog](https://socprime.com/blog/)
+- [Terms of service](https://my.socprime.com/tos/)
+- [Privacy policy](https://my.socprime.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 43.5** — developing · rubric 0.27.0 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 34.2 |
+
+**Agent readiness 16.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/soc-prime/](https://apis.io/providers/soc-prime/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SOC Prime: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/soc-prime/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
